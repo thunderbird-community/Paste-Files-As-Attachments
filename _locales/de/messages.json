@@ -1,0 +1,25 @@
+{
+  "menuCopyAttachments": {
+    "message": "Anhänge kopieren"
+  },
+  "commandCopyAttachments": {
+    "message": "Anhänge kopieren"
+  },
+  "notificationTitle": {
+    "message": "Paste Files as Attachments"
+  },
+  "notificationCopied": {
+    "message": "$COUNT$ Anhang/Anhänge kopiert. Mit Strg+V in eine neue Nachricht einfügen.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "notificationNoAttachments": {
+    "message": "Diese Nachricht hat keine Anhänge zum Kopieren."
+  },
+  "notificationCopyFailed": {
+    "message": "Die Anhänge konnten nicht kopiert werden."
+  }
+}

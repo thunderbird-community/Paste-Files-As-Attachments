@@ -5,6 +5,7 @@
   "version": "1.4",
   "author": "John Bieling",
   "homepage_url": "https://github.com/thunderbird-community/Paste-Files-As-Attachments",
+  "default_locale": "en",
   "applications": {
     "gecko": {
       "id": "paste-file-as-attachments@simple.addons",
@@ -22,6 +23,18 @@
     ]
   },
   "permissions": [
-    "compose"
-  ]
+    "compose",
+    "menus",
+    "messagesRead",
+    "clipboardWrite",
+    "notifications"
+  ],
+  "commands": {
+    "copy-attachments": {
+      "suggested_key": {
+        "default": "Alt+Shift+C"
+      },
+      "description": "__MSG_commandCopyAttachments__"
+    }
+  }
 }

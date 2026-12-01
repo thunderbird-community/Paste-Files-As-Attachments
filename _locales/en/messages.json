@@ -1,0 +1,25 @@
+{
+  "menuCopyAttachments": {
+    "message": "Copy attachments"
+  },
+  "commandCopyAttachments": {
+    "message": "Copy attachments"
+  },
+  "notificationTitle": {
+    "message": "Paste Files as Attachments"
+  },
+  "notificationCopied": {
+    "message": "$COUNT$ attachment(s) copied. Paste them into a message you are writing with Ctrl+V.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "notificationNoAttachments": {
+    "message": "This message has no attachments to copy."
+  },
+  "notificationCopyFailed": {
+    "message": "The attachments could not be copied."
+  }
+}

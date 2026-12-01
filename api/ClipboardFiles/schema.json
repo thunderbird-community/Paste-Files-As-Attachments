@@ -1,0 +1,14 @@
+[
+  {
+    "namespace": "ClipboardFiles",
+    "functions": [
+      {
+        "name": "getFiles",
+        "type": "function",
+        "async": true,
+        "description": "Returns the files of the file list currently on the system clipboard as DOM File objects. The paste event only exposes the first file of such a list. Only implemented on Windows, returns an empty list on other platforms or if the clipboard holds no file list.",
+        "parameters": []
+      }
+    ]
+  }
+]

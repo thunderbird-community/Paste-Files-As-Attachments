@@ -23,5 +23,21 @@
   },
   "permissions": [
     "compose"
-  ]
+  ],
+  "experiment_apis": {
+    "ClipboardFiles": {
+      "schema": "api/ClipboardFiles/schema.json",
+      "parent": {
+        "scopes": [
+          "addon_parent"
+        ],
+        "paths": [
+          [
+            "ClipboardFiles"
+          ]
+        ],
+        "script": "api/ClipboardFiles/implementation.js"
+      }
+    }
+  }
 }
